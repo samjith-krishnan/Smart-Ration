@@ -1,0 +1,18 @@
+# Python
+env/
+.env
+
+smartration/__pycache__/
+smartration/db.sqlite3
+*.pyc
+.env
+
+# Node
+client/Smart-Ration-Client/node_modules/
+client/Smart-Ration-Client/dist/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
